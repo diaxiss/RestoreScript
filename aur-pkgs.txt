@@ -1,0 +1,12 @@
+audacity4-bin 4.0.2-1
+catppuccin-gtk-theme-mocha 1.0.3-1
+discord-chat-exporter-plus-cli 2.47.3-1
+droidcam 1:2.1.7-1
+rose-pine-hyprcursor v0.3.2.r0.d2c0e680-1
+spicetify-cli 2.46.7-1
+spicetify-cli-debug 2.46.7-1
+sublime-text-4 4.4215-1
+vscodium-bin 1.143.17232-1
+win10fonts-auto 0.2-1
+xwaylandvideobridge 0.5.3-1
+yay 13.1.0-1

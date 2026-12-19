@@ -1,0 +1,59 @@
+@import "theme.css";
+
+* {
+  font-family: "Roboto", "Font Awesome 6 Free";
+  font-size: 1rem;
+  min-height: 0;
+}
+
+window#waybar{
+  background: @background;
+}
+
+#workspaces {
+  margin: 0 0.5rem;
+}
+
+#workspaces button {
+  color: @inactive;
+  border-radius: 0px;
+}
+
+#workspaces button:hover{
+  background: @separator;
+}
+
+#workspaces button.active{
+  color: @active;
+  border-bottom: 2px solid @active;
+}
+
+#custom-rofi{
+  color: @inactive;
+}
+
+#custom-music, #custom-rofi, #language, #clock, #pulseaudio, #bluetooth, #custom-power, #custom-lock, #tray{
+  margin: 0.25rem 0;
+  padding: 0.5rem 0.75rem;
+  transition: background 0.3s ease;
+  /* background: @separator;*/
+  border-radius: 0.5rem;
+}
+
+#custom-rofi:hover, #language:hover, #clock:hover, #pulseaudio:hover, #bluetooth:hover, #custom-power:hover, #custom-lock:hover, #custom-music:hover{
+  background: @separator;
+}
+
+#custom-music{color: @white}
+
+#language{color: @white;}
+
+#pulseaudio{color: @red;}
+
+#clock{color: @white;}
+
+#bluetooth{color: @blue;}
+
+#custom-power{color: @red;}
+
+#custom-lock{color: @yellow;}
